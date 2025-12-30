@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gcm_defaultSenderId" translatable="false">488592916417</string>
+    <string name="google_api_key" translatable="false">AIzaSyAbuQQnc8VAasoUxuaexhgad3GClO1G-Ys</string>
+    <string name="google_app_id" translatable="false">1:488592916417:android:d05388e62130df2194f940</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyAbuQQnc8VAasoUxuaexhgad3GClO1G-Ys</string>
+    <string name="google_storage_bucket" translatable="false">isg-application.appspot.com</string>
+    <string name="project_id" translatable="false">isg-application</string>
+</resources>

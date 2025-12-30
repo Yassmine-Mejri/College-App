@@ -1,0 +1,798 @@
+[
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-xhdpi_ic_1.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-xhdpi\\ic_1.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-ldpi_logo.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-ldpi\\logo.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-hdpi_facebook.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-hdpi\\facebook.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-mdpi_ic_2.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-mdpi\\ic_2.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\font_lobster_two.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\font\\lobster_two.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-ldpi_wallet.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-ldpi\\wallet.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-xxxhdpi_background_intro.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-xxxhdpi\\background_intro.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-ldpi_profile.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-ldpi\\profile.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\mipmap-xxhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-xhdpi_img_1.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-xhdpi\\img_1.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\layout_exam_student.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\layout\\exam_student.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-xhdpi_logo.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-xhdpi\\logo.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-xxxhdpi_profile2.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-xxxhdpi\\profile2.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-xxhdpi_voice_call.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-xxhdpi\\voice_call.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-xxxhdpi_ic_5.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-xxxhdpi\\ic_5.png"
+    },
+    {
+        "merged": "com.example.isgapplication.app-merged_res-37:/layout_result_student.xml.flat",
+        "source": "com.example.isgapplication.app-main-39:/layout/result_student.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-xxhdpi_ic_8.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-xxhdpi\\ic_8.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-xhdpi_profile2.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-xhdpi\\profile2.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-xhdpi_notification2.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-xhdpi\\notification2.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\layout_dashboardstudent.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\layout\\dashboardstudent.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\layout_addresult.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\layout\\addresult.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-xxxhdpi_facebook.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-xxxhdpi\\facebook.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-xhdpi_wallet.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-xhdpi\\wallet.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\font_habibi.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\font\\habibi.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\layout_bottomsheet.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\layout\\bottomsheet.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-xxhdpi_ic_7.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-xxhdpi\\ic_7.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\mipmap-xhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-mdpi_ic_1.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-mdpi\\ic_1.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\mipmap-hdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-xxxhdpi_search_icon.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-xxxhdpi\\search_icon.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-xhdpi_facebook.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-xhdpi\\facebook.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-mdpi_notification2.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-mdpi\\notification2.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-xhdpi_ic_3.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-xhdpi\\ic_3.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-hdpi_profile2.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-hdpi\\profile2.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-xxxhdpi_ic_4.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-xxxhdpi\\ic_4.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-xxhdpi_settings.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-xxhdpi\\settings.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-xxhdpi_background_intro.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-xxhdpi\\background_intro.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-xxxhdpi_ic_7.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-xxxhdpi\\ic_7.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-hdpi_wallet.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-hdpi\\wallet.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-ldpi_facebook.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-ldpi\\facebook.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-mdpi_ic_3.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-mdpi\\ic_3.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-mdpi_top_background.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-mdpi\\top_background.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-mdpi_logo.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-mdpi\\logo.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-mdpi_background_page.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-mdpi\\background_page.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-hdpi_logo.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-hdpi\\logo.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-ldpi_google.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-ldpi\\google.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-xxhdpi_background_page.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-xxhdpi\\background_page.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-xxxhdpi_notification.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-xxxhdpi\\notification.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-ldpi_top_background.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-ldpi\\top_background.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-hdpi_voice_call.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-hdpi\\voice_call.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable_edittext_background.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable\\edittext_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-mdpi_voice_call.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-mdpi\\voice_call.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-xxhdpi_search_icon.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-xxhdpi\\search_icon.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-xxxhdpi_settings.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-xxxhdpi\\settings.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable_blue_button_background.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable\\blue_button_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-xxhdpi_ic_5.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-xxhdpi\\ic_5.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable_top_background_gradient.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable\\top_background_gradient.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-xhdpi_settings.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-xhdpi\\settings.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\layout_result_prof.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\layout\\result_prof.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\mipmap-hdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-xxhdpi_img_1.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-xxhdpi\\img_1.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\mipmap-xxxhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\layout_cardexam.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\layout\\cardexam.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-hdpi_top_background.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-hdpi\\top_background.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-xxhdpi_video_call.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-xxhdpi\\video_call.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-mdpi_video_call.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-mdpi\\video_call.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-xxxhdpi_circles.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-xxxhdpi\\circles.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable_yellow_button_background.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable\\yellow_button_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-xxxhdpi_ic_1.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-xxxhdpi\\ic_1.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable_ic_launcher_background.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable\\ic_launcher_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-mdpi_facebook.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-mdpi\\facebook.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable_grey_background.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable\\grey_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-xxhdpi_google.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-xxhdpi\\google.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-mdpi_ic_7.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-mdpi\\ic_7.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-xxhdpi_ic_6.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-xxhdpi\\ic_6.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-hdpi_ic_4.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-hdpi\\ic_4.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-mdpi_circles.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-mdpi\\circles.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-hdpi_circles.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-hdpi\\circles.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\xml_data_extraction_rules.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\xml\\data_extraction_rules.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-hdpi_background_intro.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-hdpi\\background_intro.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-xhdpi_ic_2.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-xhdpi\\ic_2.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-mdpi_settings.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-mdpi\\settings.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\anim_slide_out_animation.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\anim\\slide_out_animation.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-xxhdpi_profile2.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-xxhdpi\\profile2.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable_white_background2.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable\\white_background2.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-xhdpi_notification.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-xhdpi\\notification.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-mdpi_background_intro.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-mdpi\\background_intro.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\layout_dashboard.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\layout\\dashboard.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-xxxhdpi_notification2.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-xxxhdpi\\notification2.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable_search_edit_text.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable\\search_edit_text.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-hdpi_search_icon.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-hdpi\\search_icon.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable_circle_background.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable\\circle_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-xxxhdpi_ic_6.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-xxxhdpi\\ic_6.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable_button_blue_border.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable\\button_blue_border.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-hdpi_img_1.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-hdpi\\img_1.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-xxhdpi_notification2.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-xxhdpi\\notification2.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable_baseline_add_24.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable\\baseline_add_24.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-xxxhdpi_top_background.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-xxxhdpi\\top_background.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable_baseline_remove_24.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable\\baseline_remove_24.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\layout_signup_activity.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\layout\\signup_activity.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-xxhdpi_ic_1.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-xxhdpi\\ic_1.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-xxhdpi_logo2.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-xxhdpi\\logo2.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-hdpi_ic_6.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-hdpi\\ic_6.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-xhdpi_ic_8.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-xhdpi\\ic_8.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable_white_background.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable\\white_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-xhdpi_background_intro.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-xhdpi\\background_intro.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\font_source_serif_pro.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\font\\source_serif_pro.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\anim_slide_in_animation.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\anim\\slide_in_animation.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-xxhdpi_logo.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-xxhdpi\\logo.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-ldpi_background_page.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-ldpi\\background_page.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-xxxhdpi_img_1.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-xxxhdpi\\img_1.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\mipmap-mdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\layout_login_activity.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\layout\\login_activity.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-xhdpi_profile.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-xhdpi\\profile.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-xxxhdpi_background_page.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-xxxhdpi\\background_page.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-mdpi_ic_8.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-mdpi\\ic_8.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-xxhdpi_notification.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-xxhdpi\\notification.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable_top_banner_background.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable\\top_banner_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable_banner_background.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable\\banner_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-xhdpi_ic_7.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-xhdpi\\ic_7.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-hdpi_ic_5.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-hdpi\\ic_5.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-mdpi_google.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-mdpi\\google.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-xxhdpi_profile.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-xxhdpi\\profile.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-hdpi_video_call.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-hdpi\\video_call.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-hdpi_ic_8.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-hdpi\\ic_8.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-xhdpi_ic_6.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-xhdpi\\ic_6.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable_dialog_bkg.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable\\dialog_bkg.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\mipmap-xxxhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-mdpi_notification.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-mdpi\\notification.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable_baseline_clear_24.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable\\baseline_clear_24.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable_ic_launcher_foreground.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable\\ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-xhdpi_logo2.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-xhdpi\\logo2.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\layout_cadrresult.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\layout\\cadrresult.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-mdpi_profile2.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-mdpi\\profile2.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable_white_background_profil.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable\\white_background_profil.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-hdpi_ic_3.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-hdpi\\ic_3.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-xxhdpi_circles.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-xxhdpi\\circles.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-ldpi_notification.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-ldpi\\notification.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable_bottom_background.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable\\bottom_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-ldpi_settings.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-ldpi\\settings.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-mdpi_ic_6.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-mdpi\\ic_6.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-xxhdpi_facebook.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-xxhdpi\\facebook.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-xxhdpi_ic_2.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-xxhdpi\\ic_2.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-xxxhdpi_logo2.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-xxxhdpi\\logo2.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-xhdpi_top_background.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-xhdpi\\top_background.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-xxxhdpi_profile.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-xxxhdpi\\profile.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-xxxhdpi_ic_2.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-xxxhdpi\\ic_2.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-xxxhdpi_wallet.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-xxxhdpi\\wallet.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-xhdpi_background_page.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-xhdpi\\background_page.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable_top_background2.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable\\top_background2.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\raw_spla.json.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\raw\\spla.json"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-mdpi_ic_5.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-mdpi\\ic_5.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable_edittext_border.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable\\edittext_border.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-hdpi_notification2.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-hdpi\\notification2.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-xhdpi_voice_call.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-xhdpi\\voice_call.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-xxxhdpi_ic_8.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-xxxhdpi\\ic_8.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\xml_backup_rules.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\xml\\backup_rules.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\layout_splash_screen.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\layout\\splash_screen.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-xxxhdpi_google.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-xxxhdpi\\google.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-xxhdpi_ic_4.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-xxhdpi\\ic_4.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-hdpi_notification.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-hdpi\\notification.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-hdpi_ic_2.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-hdpi\\ic_2.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-xhdpi_ic_4.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-xhdpi\\ic_4.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\font_quattrocento_sans.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\font\\quattrocento_sans.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-xxhdpi_wallet.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-xxhdpi\\wallet.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-hdpi_settings.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-hdpi\\settings.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-ldpi_background_intro.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-ldpi\\background_intro.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-hdpi_profile.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-hdpi\\profile.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\mipmap-mdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-xxhdpi_ic_3.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-xxhdpi\\ic_3.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\mipmap-xxhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-xhdpi_search_icon.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-xhdpi\\search_icon.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable_beige_button_background.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable\\beige_button_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\mipmap-xhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-mdpi_ic_4.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-mdpi\\ic_4.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\layout_profil_activity.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\layout\\profil_activity.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-xxxhdpi_voice_call.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-xxxhdpi\\voice_call.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-xhdpi_google.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-xhdpi\\google.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-mdpi_search_icon.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-mdpi\\search_icon.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-xhdpi_circles.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-xhdpi\\circles.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-hdpi_ic_1.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-hdpi\\ic_1.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-xxhdpi_top_background.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-xxhdpi\\top_background.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-mdpi_profile.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-mdpi\\profile.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-hdpi_ic_7.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-hdpi\\ic_7.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-mdpi_wallet.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-mdpi\\wallet.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\layout_exam_prof.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\layout\\exam_prof.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-hdpi_logo2.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-hdpi\\logo2.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-xxxhdpi_video_call.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-xxxhdpi\\video_call.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-xxxhdpi_ic_3.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-xxxhdpi\\ic_3.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-hdpi_background_page.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-hdpi\\background_page.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-xxxhdpi_logo.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-xxxhdpi\\logo.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-mdpi_img_1.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-mdpi\\img_1.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-xhdpi_ic_5.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-xhdpi\\ic_5.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-hdpi_google.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-hdpi\\google.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-mdpi_logo2.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-mdpi\\logo2.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-ldpi_img_1.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-ldpi\\img_1.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-merged_res-37:\\drawable-xhdpi_video_call.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.0\\com.example.isgapplication.app-main-39:\\drawable-xhdpi\\video_call.png"
+    }
+]

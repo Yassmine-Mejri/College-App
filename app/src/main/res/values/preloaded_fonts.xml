@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="preloaded_fonts" translatable="false">
+        <item>@font/habibi</item>
+        <item>@font/lobster_two</item>
+        <item>@font/quattrocento_sans</item>
+        <item>@font/source_serif_pro</item>
+    </array>
+</resources>

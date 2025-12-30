@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "488592916417",
+    "project_id": "isg-application",
+    "storage_bucket": "isg-application.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:488592916417:android:d05388e62130df2194f940",
+        "android_client_info": {
+          "package_name": "com.example.isgapplication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAbuQQnc8VAasoUxuaexhgad3GClO1G-Ys"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
